@@ -80,10 +80,12 @@ A typical event is someone trying to access a port on the server
 Node.js files must be initiated on the server before having any effect
 Node.js files have extension ".js"
 
-What Is Node.js?
+#What Is Node.js?
+
 Node.js® is a JavaScript runtime built on Chrome’s V8 JavaScript engine.
  Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.
 Node.js is an event-based, non-blocking, asynchronous I/O framework that uses Google’s V8 JavaScript engine and libuv library.
  
-Node Binaries vs Version Manager
+#Node Binaries vs Version Manager
+
 Many websites will recommend that you head to the official Node download page and grab the Node binaries for your system. While that works, I would suggest that you use a version manager instead. This is a program which allows you to install multiple versions of Node and switch between them at will. There are various advantages to using a version manager. For example, it negates potential permission issues which would otherwise see you installing packages with admin permissions.
