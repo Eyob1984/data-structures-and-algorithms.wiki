@@ -1,0 +1,1 @@
+Partials. When using the default view engine ( ejs ), Sails supports the use of partials (i.e. "view partials"). Partials are basically just views that are designed to be used from within other views. They are particularly useful for reusing the same markup between different views, layouts, and even other partials.
